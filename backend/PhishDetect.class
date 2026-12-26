@@ -1,0 +1,32 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+import org.antlr.v4.runtime.tree.ParseTreeListener;
+
+public interface PhishDetectListener extends ParseTreeListener {
+   void enterProgram(PhishDetectParser$ProgramContext var1);
+
+   void exitProgram(PhishDetectParser$ProgramContext var1);
+
+   void enterRuleDefinition(PhishDetectParser$RuleDefinitionContext var1);
+
+   void exitRuleDefinition(PhishDetectParser$RuleDefinitionContext var1);
+
+   void enterCondition(PhishDetectParser$ConditionContext var1);
+
+   void exitCondition(PhishDetectParser$ConditionContext var1);
+
+   void enterPredicate(PhishDetectParser$PredicateContext var1);
+
+   void exitPredicate(PhishDetectParser$PredicateContext var1);
+
+   void enterField(PhishDetectParser$FieldContext var1);
+
+   void exitField(PhishDetectParser$FieldContext var1);
+
+   void enterOperator(PhishDetectParser$OperatorContext var1);
+
+   void exitOperator(PhishDetectParser$OperatorContext var1);
+
+   void enterLogicOp(PhishDetectParser$LogicOpContext var1);
+
+   void exitLogicOp(PhishDetectParser$LogicOpContext var1);
+}

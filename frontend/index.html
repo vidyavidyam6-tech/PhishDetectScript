@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishDetectScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>PhishDetectScript</h1>
+    <p>Phishing Email Detection System</p>
+
+    <h2>Email Analyzer</h2>P
+
+    <form id="emailForm">
+        <label>Sender Email:</label>
+        <input type="email" id="sender" placeholder="Enter sender email">
+
+        <label>Subject:</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+
+        <label>Email Body:</label>
+        <textarea id="body" placeholder="Enter email content"></textarea>
+
+        <label>Link:</label>
+        <input type="text" id="link" placeholder="Enter link">
+
+        <label>Attachment:</label>
+        <input type="text" id="attachment" placeholder="Enter attachment">
+
+        <button type="submit">Analyze Email</button>
+    </form>
+    <div id="resultBox" class="result-box">
+    <h2 id="resultStatus">Analysis Result</h2>
+    <p id="resultMessage">Your email analysis will appear here.</p>
+
+    <h3>Detection Summary</h3>
+    <div id="warningList"></div>
+
+    <canvas id="detectionChart" width="400" height="200"></canvas>
+</div>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

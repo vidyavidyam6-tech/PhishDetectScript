@@ -1,0 +1,22 @@
+rule suspicious_sender {
+    when sender contains "unknown"
+    then flag "Suspicious sender detected";
+}
+
+rule dangerous_attachment {
+    when attachment contains ".exe"
+    then flag "Dangerous attachment detected";
+}
+
+rule suspicious_subject {
+    when subject contains "winner"
+    then flag "Suspicious subject detected";
+}
+rule suspicious_login {
+    when link contains "login" and body contains "verify"
+    then flag "Suspicious login link detected";
+}
+rule suspicious_keyword {
+    when subject contains "prize" or body contains "claim"
+    then flag "Suspicious keyword detected";
+}
