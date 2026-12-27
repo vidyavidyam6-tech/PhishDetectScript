@@ -11,7 +11,7 @@ document.getElementById("emailForm").addEventListener("submit", async function (
     email.append("attachment", document.getElementById("attachment").value);
 
     try {
-        const response = await fetch("http://localhost:9090/analyze", {
+        const response = await fetch("https://phishdetectscript.onrender.com/analyze", {
             method: "POST",
             headers: {
                 "Content-Type": "application/x-www-form-urlencoded"
